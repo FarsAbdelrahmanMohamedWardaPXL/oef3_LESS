@@ -1,0 +1,93 @@
+
+@primary: #4CAF50;
+@secondary: #f4f4f4;
+@border: #cccccc;
+@text: #333;
+
+
+.rounded(@radius: 5px) {
+    border-radius: @radius;
+}
+
+.input-style() {
+    padding: 6px;
+    border: 1px solid @border;
+    .rounded(4px);
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    color: @text;
+    background-color: @secondary;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+
+.header {
+    margin-bottom: 30px;
+
+    img {
+        width: 200px;
+        border: 2px solid @border;
+        .rounded(8px);
+    }
+}
+form {
+    max-width: 700px;
+    background: white;
+    padding: 20px;
+    .rounded(10px);
+}
+
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+
+    label {
+        width: 120px;
+        font-weight: bold;
+    }
+
+    .inline-label {
+        width: auto;
+        margin-left: 20px;
+    }
+
+    input,
+    textarea {
+        flex: 1;
+        .input-style();
+    }
+
+    input[type="range"] {
+        border: none;
+    }
+}
+
+
+.stars {
+    label {
+        margin-right: 10px;
+        font-weight: normal;
+        color: @primary;
+    }
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: @primary;
+    color: white;
+    border: none;
+    cursor: pointer;
+    .rounded(6px);
+}
